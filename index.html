@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <dialog id="favDialog">
+            <form>
+                <p>
+                <label>
+                    <label for="title">title</label>
+                        <p><input type="text" name="title" id="title" ></p>
+                    <label for="author">author</label>
+                        <p><input type="text" name="author" id="author" ></p>
+                    <label for="pages">pages</label>
+                        <p><input type="number" name="pages" id="pages" ></p>
+                    <label for="read">read</label>
+                        <p><input type="text" name="read" id="read" ></p>
+                </label>
+                </p>
+                <div>
+                <button value="cancel" formmethod="dialog">Cancel</button>
+                <button id="confirmBtn" value="default">Confirm</button>
+                </div>
+            </form>
+            </dialog>
+            <p>
+            <button id="showDialog">New Book</button>
+            </p>
+        <p></p>
+        <div id="cards"></div>
+
+    </div>
+    
+    <script src="src.js"></script>
+</body>
+</html>
